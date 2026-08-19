@@ -21,7 +21,18 @@ public class Main {
 		 *  Github -> el contenedor 
 		 * 
 		 * 
-		 * 
+		 * Tarea 
+		 *   productos 
+		 *    id 
+		 *    nombre
+		 *    marca
+		 *    sabor 
+		 *    cantidad
+		 *    porcion 
+		 *    precio 
+		 *    
+		 *    Main CRUD 
+		 *    SCanner 
 		 * 
 		 * 
 		 * 
